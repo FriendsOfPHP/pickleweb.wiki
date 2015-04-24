@@ -1,5 +1,29 @@
 # Testing
 
+## Accounts
+Accounts are only handled via:
+* github
+* bitbucket
+* google
+
+We may add other providers support, while no other are planed at this stage.
+
+The unique identifier is the email. Be sure that your account for these various providers has the same email. All operation are readonly, so allowing pickleweb app should not bring any issue.
+
+As of now an account profile will show all info, including those not public within a given provider. This is a temporary situation and will be fixed before final (see https://github.com/FriendsOfPHP/pickleweb/issues/25)
+
+One unique identifier in pickleweb can be associated with many providers.
+
+## Extensions
+Extensions should have a composer.json. If you do not have one yet, you can use pickle to create one in your master branch (see https://github.com/FriendsOfPHP/pickle).
+
+Older releases (tags) without a composer.json but a package.xml will still be imported transparently. However, they may not work well when used from composer as composer requires the presence of a composer.json.
+
+Only the owner of a repository can register an extension. This will prevent random registration by developers having nothing to do with the extensions. Besides the filtering of bad or wrong extensions repository registrations, it will prevent non owner to access critical information from upcoming features in pickleweb (CI, static analyzer, etc.).
+
+## New releases
+New releases are supported via the creation of a new tag. The tag name must match semver (see https://packagist.org/about). Any tag name not matching this scheme will be skipped. We may implement the ability to use special branches in the same way than dev-master at some point.
+
 ## github Hook:
 
 * fork pierre/igbinary
