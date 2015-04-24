@@ -24,6 +24,15 @@ Only the owner of a repository can register an extension. This will prevent rand
 ## New releases
 New releases are supported via the creation of a new tag. The tag name must match semver (see https://packagist.org/about). Any tag name not matching this scheme will be skipped. We may implement the ability to use special branches in the same way than dev-master at some point.
 
+To be able to do it, you will have to setup web hooks on github. Custom webhooks will be implemented later. We focus now on github.
+
+Once done, a new release notification to pickleweb is as simple as:
+
+git tag 1.4.53
+git push tag 1.4.53
+
+Github's releases are in the work, they may be available as well before the initial final release or shortly after.
+
 ## github Hook:
 
 * fork pierre/igbinary
