@@ -31,6 +31,8 @@ Once done, a new release notification to pickleweb is as simple as:
 git tag 1.4.53
 git push tag 1.4.53
 
+An invalid tag name will be ignored (for example you tag a dev version with some more verbose name). An error 400 with a message will be returned but nothing will be imported.
+
 Github's releases are in the work, they may be available as well before the initial final release or shortly after.
 
 ## github Hook:
