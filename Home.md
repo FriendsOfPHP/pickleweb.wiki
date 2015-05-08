@@ -38,6 +38,7 @@ Github's releases are in the work, they may be available as well before the init
 * fork pierre/igbinary
 * import the extension using git@github.com:<yourhandle>/igbinary.git
 * Follow this instruction to setup a external URL to access localhost https://developer.github.com/webhooks/configuring/
+* then, on the github.com repository page, go by Settings => Webhooks & Services => Add Webhook
 * use yournorkhost/github/hook/<yourhandle>/igbinary replace the last two parts with any other matching a given extension, replace yournorkhost with the hostname you got (like  http://7e9ea9dc.ngrok.com)
 * for the event types option, choose individual types: Create, Delete, Release
 * for the content type, choose application/json
