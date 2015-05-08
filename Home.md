@@ -38,7 +38,7 @@ Github's releases are in the work, they may be available as well before the init
 * fork pierre/igbinary
 * import the extension using git@github.com:<yourhandle>/igbinary.git
 * Follow this instruction to setup a external URL to access localhost https://developer.github.com/webhooks/configuring/
-* use <yournorkhost>/github/hook/<yourhandle>/igbinary replace the last two parts with any other matching a given extension
+* use yournorkhost/github/hook/<yourhandle>/igbinary replace the last two parts with any other matching a given extension, replace yournorkhost with the hostname you got (like  http://7e9ea9dc.ngrok.com)
 * To get the API Key for pickleweb, open the redis console and run: hgetall extension_apikey
 
 You can create a first tag using:
