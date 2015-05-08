@@ -42,7 +42,7 @@ Github's releases are in the work, they may be available as well before the init
 * use yournorkhost/github/hook/<yourhandle>/igbinary replace the last two parts with any other matching a given extension, replace yournorkhost with the hostname you got (like  http://7e9ea9dc.ngrok.com)
 * for the event types option, choose individual types: Create/Delete tag, Release
 * for the content type, choose application/json
-* To get the API Key for pickleweb, open the redis console and run: hgetall extension_apikey
+* To get the API Key for pickleweb, go to your package info page, and click the get an API key.
 
 You can create a first tag using:
 git tag 1.2.3
